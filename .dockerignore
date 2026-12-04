@@ -1,0 +1,8 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+render.yaml
+DEPLOY_RENDER.md
+config/.installed
+uploads/fuga_*

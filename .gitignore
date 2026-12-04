@@ -1,0 +1,6 @@
+# Archivos generados o con datos reales: no se suben al repositorio
+config/.installed
+uploads/*
+!uploads/.htaccess
+.env
+.DS_Store
